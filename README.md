@@ -22,7 +22,7 @@ CountVision/
 └── README.md
 ```
 
-Foto dan dataset **tidak ada di repositori** karena ukurannya besar. Dataset dibagikan lewat Google Drive: [tautan Drive].
+Foto dan dataset **tidak ada di repositori** karena ukurannya besar. Dataset dibagikan lewat Google Drive: https://drive.google.com/drive/folders/1PLpCWQwdKqkaF5ciGI6z6ovmtAV_g5nx?usp=sharing.
 
 ---
 
