@@ -1,0 +1,9 @@
+streamlit
+opencv-python-headless
+numpy
+pillow
+scikit-image
+scikit-learn
+joblib
+# mode YOLO (berat, menarik torch). M3 melatih dengan versi 8.4.213:
+ultralytics

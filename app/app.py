@@ -34,9 +34,8 @@ elif mode == MODE2:
                        ("" if ml.tersedia(opsi["nama"]) else "  \n**Model belum tersedia.**"))
 else:
     opsi["conf"] = st.sidebar.slider("Ambang kepercayaan", 0.05, 0.95, yolo.CONF_DEFAULT, 0.05)
-    opsi["imgsz"] = st.sidebar.select_slider("Ukuran input", [320, 480, 640, 800, 1024], yolo.IMGSZ_DEFAULT)
-    opsi["varian"] = st.sidebar.selectbox("Preprocessing sebelum YOLO", ["P0", "P1", "P2", "P3", "P4"],
-                                          help="Samakan dengan data yang dipakai M3 saat training.")
+    st.sidebar.caption("YOLO11n dilatih pada citra P4: preprocessing P4 dijalankan otomatis, "
+                       "lalu deteksi dengan ukuran input 640 dan NMS IoU 0,70.")
     if not yolo.tersedia():
         st.sidebar.caption("**Model belum tersedia.**")
 
