@@ -16,9 +16,9 @@ Proyek mata kuliah **Pengenalan Citra Digital dan Computer Vision**. Sistem ini 
 
 ```
 CountVision/
-├── M1/    pengolahan citra dan baseline klasik (dijelaskan di bawah)
-├── M2/    [diisi M2]
-├── M3/    [diisi M3]
+├── M1/    Pengolahan citra dan baseline klasik
+├── M2/    Ekstraksi fitur, SVM, Random Forest, dan evaluasi Machine Learning
+├── M3/    Pelatihan, evaluasi, dan inferensi YOLO11n
 └── README.md
 ```
 
